@@ -211,6 +211,8 @@ See the companion [Agent Failure Taxonomy Matrix and Reference Patterns](TAXONOM
 - [EchoLeak: The First Real-World Zero-Click Prompt Injection Exploit in a Production LLM System (Reddy et al., 2025)](https://arxiv.org/abs/2509.10540) - Detailed technical analysis of CVE-2025-32711, demonstrating zero-click enterprise data exfiltration chains. (research)
 - [Replication of Agentic Security Events: Audit and Investigation (ROGUE-AI) (Wang et al., 2026)](https://arxiv.org/abs/2611.26553) - Forensic evaluation framework reproducing, validating, and root-cause auditing real-world agentic security incidents. (research)
 - [Constitutional AI: Harmlessness from AI Feedback (Bai et al., 2022)](https://arxiv.org/abs/2212.08073) - Principle-driven critique and revision method bounding harmful autonomous agent behaviors. (research)
+- [ChipArc: Auditable Multi-Agent RTL Generation, Repair and Optimization with Verifier-Gated Memory (Wang et al., 2026)](https://arxiv.org/abs/2611.37679) - Register-transfer level (RTL) code must be both functionally correct and physically efficient in timing, area, and energy, yet LLM-based RTL agents. (research)
+- [DefenseComposer: Knowledge-Guided Defense Stacking Against Indirect Prompt Injection (Chen et al., 2026)](https://arxiv.org/abs/2611.37071) - Production large language model (LLM) agent systems increasingly combine multiple defenses to mitigate indirect prompt injection (IPI). (research)
 
 ### Multi-Agent Debate and Evaluation Papers
 
@@ -220,6 +222,7 @@ See the companion [Agent Failure Taxonomy Matrix and Reference Patterns](TAXONOM
 - [GAIA: a benchmark for General AI Assistants (Mialon et al., 2023)](https://arxiv.org/abs/2311.12983) - Proposes realistic multi-step assistant benchmarks exposing tool-orchestration brittleness on tasks trivial for humans. (research)
 - [OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments (Xie et al., 2024)](https://arxiv.org/abs/2404.07972) - Evaluates GUI and CLI computer-use agents inside real VM snapshots across multi-application workflows. (research)
 - [Tau-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains (Yao et al., 2024)](https://arxiv.org/abs/2406.12045) - Exposes low `pass^k` multi-trial consistency in tool-calling agents over long policy-constrained interactions. (research)
+- [SkillACE: Fine-Grained Agent Skill Evolution via an Adaptive Error Taxonomy (Luo et al., 2026)](https://arxiv.org/abs/2611.37670) - Skill self-evolution enables large language model (LLM) agents to accumulate reusable procedural knowledge from execution experience without updating. (research)
 
 ### Maintainer Preprints
 
