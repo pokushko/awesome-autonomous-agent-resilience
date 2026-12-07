@@ -39,6 +39,7 @@ See the companion [Agent Failure Taxonomy Matrix and Reference Patterns](TAXONOM
 - [Claude Agent SDK](https://github.com/anthropics/claude-agent-sdk-python) - Official Python SDK for building tool-using agents with structured hooks, permission controls, and bounded turns. (production, 8.7k stars, 2026-11)
 - [Google ADK](https://github.com/google/adk-python) - Code-first Python toolkit from Google for building, composing, and evaluating hierarchical multi-agent systems. (production, 22.5k stars, 2026-11)
 - [Strands Agents SDK](https://github.com/strands-agents/harness-sdk) - Model-driven Python SDK focused on modular tool orchestration and production lifecycle hooks. (production, 9.3k stars, 2026-11)
+- [dify](https://github.com/langgenius/dify) - Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC. (research, 162.2k stars, 2026-11)
 - [AgentBunker](https://github.com/pokushko/agent-bunker) - Lightweight chaos and resilience harness providing atomic SQLite WAL journaling, RSS ceiling guards, and tri-state circuit breakers. (maintainer's project, 2026-11)
 
 ## Structured Output and Human-in-the-Loop Controls
@@ -86,6 +87,7 @@ See the companion [Agent Failure Taxonomy Matrix and Reference Patterns](TAXONOM
 - [PyRIT](https://github.com/microsoft/PyRIT) - Microsoft AI Red Team automation toolkit executing multi-turn adversarial probes and risk scoring workflows. (production, 5.2k stars, 2026-11)
 - [Promptfoo](https://github.com/promptfoo/promptfoo) - CLI testing and red-teaming harness scanning prompts, RAG pipelines, and agents for regressions in CI. (production, 27.9k stars, 2026-11)
 - [Snyk Agent-Scan](https://github.com/snyk/agent-scan) - Security scanner (formerly Invariant Labs MCP-Scan) detecting MCP tool poisoning, prompt injections, and toxic agent data flows. (production, 3.3k stars, 2026-11)
+- [ECC](https://github.com/affaan-m/ECC) - The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude. (research, 313.6k stars, 2026-11)
 
 ## Sandboxing and Execution Isolation
 
@@ -194,6 +196,7 @@ See the companion [Agent Failure Taxonomy Matrix and Reference Patterns](TAXONOM
 - [SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering (Yang et al., 2024)](https://arxiv.org/abs/2405.15793) - Demonstrates that well-designed agent-computer interfaces and linters substantially curb loop and syntax failures. (research)
 - [SkillBridge: Cost-Aware Diagnosis and Repair of Cross-OS Compatibility Defects in Agent Skills (Xu et al., 2026)](https://arxiv.org/abs/2611.26256) - Cost-aware diagnostic and repair framework resolving OS-level compatibility defects in executable agent skills. (research)
 - [Beyond Weight Updates: Evolving Agent Harnesses for Domain Specialization (Chen, 2026)](https://arxiv.org/abs/2611.25380) - Empirical study on evolving agent harnesses across prompts, tool schemas, and skills while keeping model weights frozen. (research)
+- [From Denial to Detour: How Recovery Hints Enable Authorization Bypass in LLM Agents (Lian et al., 2026)](https://arxiv.org/abs/2611.37500) - To make LLM agents more reliable, tool developers often tell the agent what to do next in their error messages, for example by suggesting another. (research)
 
 ### Memory and Long-Context Stability
 
