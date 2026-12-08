@@ -204,6 +204,7 @@ See the companion [Agent Failure Taxonomy Matrix and Reference Patterns](TAXONOM
 - [MemGPT: Towards LLMs as Operating Systems (Packer et al., 2023)](https://arxiv.org/abs/2310.08560) - Introduces virtual context management inspired by OS RAM-to-disk paging for unbounded multi-session conversations. (research)
 - [A-MEM: Agentic Memory for LLM Agents (Xu et al., 2025)](https://arxiv.org/abs/2502.12110) - Zettelkasten-inspired memory architecture generating structured notes that dynamically link and evolve historical context. (research)
 - [Generative Agents: Interactive Simulacra of Human Behavior (Park et al., 2023)](https://arxiv.org/abs/2304.03442) - Pioneers recency-importance-relevance memory retrieval scoring and periodic reflection trees. (research)
+- [CORE-MAS: Counterfactual, Task-Aware Recoverable Memory for Collaborative LLM Agents (Xu and Liu, 2026)](https://arxiv.org/abs/2612.07503) - Distributed LLM agents must retain enough evidence to complete future tasks when part of their collective memory becomes unavailable, which requires. (research)
 
 ### Prompt Injection, Security, and Alignment
 
@@ -216,6 +217,7 @@ See the companion [Agent Failure Taxonomy Matrix and Reference Patterns](TAXONOM
 - [Constitutional AI: Harmlessness from AI Feedback (Bai et al., 2022)](https://arxiv.org/abs/2212.08073) - Principle-driven critique and revision method bounding harmful autonomous agent behaviors. (research)
 - [ChipArc: Auditable Multi-Agent RTL Generation, Repair and Optimization with Verifier-Gated Memory (Wang et al., 2026)](https://arxiv.org/abs/2611.37679) - Register-transfer level (RTL) code must be both functionally correct and physically efficient in timing, area, and energy, yet LLM-based RTL agents. (research)
 - [DefenseComposer: Knowledge-Guided Defense Stacking Against Indirect Prompt Injection (Chen et al., 2026)](https://arxiv.org/abs/2611.37071) - Production large language model (LLM) agent systems increasingly combine multiple defenses to mitigate indirect prompt injection (IPI). (research)
+- [SoK: Security Benchmarking for Autonomous AI Agents (Samuel et al., 2026)](https://arxiv.org/abs/2612.06948) - Large Language Model (LLM)-based agents are rapidly evolving from stateless text generators into tool-integrated, stateful, and multi-agent systems. (research)
 
 ### Multi-Agent Debate and Evaluation Papers
 
@@ -226,6 +228,7 @@ See the companion [Agent Failure Taxonomy Matrix and Reference Patterns](TAXONOM
 - [OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments (Xie et al., 2024)](https://arxiv.org/abs/2404.07972) - Evaluates GUI and CLI computer-use agents inside real VM snapshots across multi-application workflows. (research)
 - [Tau-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains (Yao et al., 2024)](https://arxiv.org/abs/2406.12045) - Exposes low `pass^k` multi-trial consistency in tool-calling agents over long policy-constrained interactions. (research)
 - [SkillACE: Fine-Grained Agent Skill Evolution via an Adaptive Error Taxonomy (Luo et al., 2026)](https://arxiv.org/abs/2611.37670) - Skill self-evolution enables large language model (LLM) agents to accumulate reusable procedural knowledge from execution experience without updating. (research)
+- [Diagnosing Coordination Failures in Multi-Agent LLM Systems: Plan Visibility, Revision Timing, and Task-Specific Remedies (Cao, 2026)](https://arxiv.org/abs/2612.06884) - Shared digital infrastructures increasingly bring together AI agents acting for different principals, yet little is known about how information. (research)
 
 ### Maintainer Preprints
 
