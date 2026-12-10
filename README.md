@@ -40,6 +40,7 @@ See the companion [Agent Failure Taxonomy Matrix and Reference Patterns](TAXONOM
 - [Google ADK](https://github.com/google/adk-python) - Code-first Python toolkit from Google for building, composing, and evaluating hierarchical multi-agent systems. (production, 22.6k stars, 2026-12)
 - [Strands Agents SDK](https://github.com/strands-agents/harness-sdk) - Model-driven Python SDK focused on modular tool orchestration and production lifecycle hooks. (production, 9.4k stars, 2026-12)
 - [dify](https://github.com/langgenius/dify) - Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC. (research, 162.6k stars, 2026-12)
+- [pi](https://github.com/earendil-works/pi) - AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI. (research, 126.1k stars, 2026-12)
 - [AgentBunker](https://github.com/pokushko/agent-bunker) - Lightweight chaos and resilience harness providing atomic SQLite WAL journaling, RSS ceiling guards, and tri-state circuit breakers. (maintainer's project, 2026-11)
 
 ## Structured Output and Human-in-the-Loop Controls
@@ -229,6 +230,8 @@ See the companion [Agent Failure Taxonomy Matrix and Reference Patterns](TAXONOM
 - [Tau-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains (Yao et al., 2024)](https://arxiv.org/abs/2406.12045) - Exposes low `pass^k` multi-trial consistency in tool-calling agents over long policy-constrained interactions. (research)
 - [SkillACE: Fine-Grained Agent Skill Evolution via an Adaptive Error Taxonomy (Luo et al., 2026)](https://arxiv.org/abs/2611.37670) - Skill self-evolution enables large language model (LLM) agents to accumulate reusable procedural knowledge from execution experience without updating. (research)
 - [Diagnosing Coordination Failures in Multi-Agent LLM Systems: Plan Visibility, Revision Timing, and Task-Specific Remedies (Cao, 2026)](https://arxiv.org/abs/2612.06884) - Shared digital infrastructures increasingly bring together AI agents acting for different principals, yet little is known about how information. (research)
+- [Cooperative agents specialize more but explore less (Gao et al., 2026)](https://arxiv.org/abs/2612.07273) - Cooperation is essential for multi-agent systems to succeed. (research)
+- [Reasoning on Demand for Production Multi-Agent Assistants (Kumar et al., 2026)](https://arxiv.org/abs/2612.06883) - A multi-agent assistant must repeatedly decide which agent acts next. (research)
 
 ### Maintainer Preprints
 
