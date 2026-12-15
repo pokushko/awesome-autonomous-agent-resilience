@@ -9,4 +9,6 @@ user_agent = "Mozilla/5.0 (compatible; lychee-link-checker/1.0)"
 exclude = [
   "^https://doi\\.org/10\\.5281/zenodo\\.",
   "^https://zenodo\\.org/records/",
+  # The Register WAF intermittently returns HTTP 403 to GitHub Actions runners.
+  "^https://www\\.theregister\\.com/",
 ]
