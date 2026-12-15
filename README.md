@@ -232,6 +232,9 @@ See the companion [Agent Failure Taxonomy Matrix and Reference Patterns](TAXONOM
 - [Diagnosing Coordination Failures in Multi-Agent LLM Systems: Plan Visibility, Revision Timing, and Task-Specific Remedies (Cao, 2026)](https://arxiv.org/abs/2612.06884) - Shared digital infrastructures increasingly bring together AI agents acting for different principals, yet little is known about how information. (research)
 - [Cooperative agents specialize more but explore less (Gao et al., 2026)](https://arxiv.org/abs/2612.07273) - Cooperation is essential for multi-agent systems to succeed. (research)
 - [Reasoning on Demand for Production Multi-Agent Assistants (Kumar et al., 2026)](https://arxiv.org/abs/2612.06883) - A multi-agent assistant must repeatedly decide which agent acts next. (research)
+- [Communication-Aware Hybrid Quantum--Classical Multi-Agent RL for Self-Adaptive Multi-Source Tracking (Do and Nguyen, 2026)](https://arxiv.org/abs/2612.19648) - Self-adaptive sensor networks must autonomously coordinate sensing and communication under partial observability, finite energy, unreliable links. (research)
+- [Learning Coordination from Drift in LLM-Based Multi-Agent Systems (Park et al., 2026)](https://arxiv.org/abs/2612.20517) - Large language model (LLM)-based multi-agent systems have shown strong collaborative capabilities through communication, planning, and role. (research)
+- [GHOST: Botnets as a Swarm Execution Platform for an Adversarial Multi-Agent Orchestrator (Simpson et al., 2026)](https://arxiv.org/abs/2612.20060) - Motivated by a lack of empirical telemetry on agentic orchestration of distributed attacks, we introduce the Generative Hierarchical Orchestration. (research)
 
 ### Maintainer Preprints
 
