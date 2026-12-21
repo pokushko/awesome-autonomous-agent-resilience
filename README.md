@@ -198,6 +198,8 @@ See the companion [Agent Failure Taxonomy Matrix and Reference Patterns](TAXONOM
 - [SkillBridge: Cost-Aware Diagnosis and Repair of Cross-OS Compatibility Defects in Agent Skills (Xu et al., 2026)](https://arxiv.org/abs/2611.26256) - Cost-aware diagnostic and repair framework resolving OS-level compatibility defects in executable agent skills. (research)
 - [Beyond Weight Updates: Evolving Agent Harnesses for Domain Specialization (Chen, 2026)](https://arxiv.org/abs/2611.25380) - Empirical study on evolving agent harnesses across prompts, tool schemas, and skills while keeping model weights frozen. (research)
 - [From Denial to Detour: How Recovery Hints Enable Authorization Bypass in LLM Agents (Lian et al., 2026)](https://arxiv.org/abs/2611.37500) - To make LLM agents more reliable, tool developers often tell the agent what to do next in their error messages, for example by suggesting another. (research)
+- [AI Agent Governance with Formal Verification (Shao et al., 2026)](https://arxiv.org/abs/2612.19882) - Institutions deploying AI agents built on large language models (LLMs) need assurance that their rules are followed. (research)
+- [Decision Models as Safety Judges for LLM Agents: An Empirical Study (Chen et al., 2026)](https://arxiv.org/abs/2612.19660) - Securing LLM agents requires accurate, low-latency safety judgments across user requests, external content, tool calls, multi-step actions, and final. (research)
 
 ### Memory and Long-Context Stability
 
@@ -206,6 +208,7 @@ See the companion [Agent Failure Taxonomy Matrix and Reference Patterns](TAXONOM
 - [A-MEM: Agentic Memory for LLM Agents (Xu et al., 2025)](https://arxiv.org/abs/2502.12110) - Zettelkasten-inspired memory architecture generating structured notes that dynamically link and evolve historical context. (research)
 - [Generative Agents: Interactive Simulacra of Human Behavior (Park et al., 2023)](https://arxiv.org/abs/2304.03442) - Pioneers recency-importance-relevance memory retrieval scoring and periodic reflection trees. (research)
 - [CORE-MAS: Counterfactual, Task-Aware Recoverable Memory for Collaborative LLM Agents (Xu and Liu, 2026)](https://arxiv.org/abs/2612.07503) - Distributed LLM agents must retain enough evidence to complete future tasks when part of their collective memory becomes unavailable, which requires. (research)
+- [Measuring Contextual Privacy in Post-Trained LLM Agents: From Probabilistic Decisions to Tool Actions (Liu et al., 2026)](https://arxiv.org/abs/2612.19624) - As large language model (LLM) agents increasingly access and transmit information through external tools, ensuring that their actions comply. (research)
 
 ### Prompt Injection, Security, and Alignment
 
