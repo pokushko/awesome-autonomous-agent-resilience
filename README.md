@@ -209,6 +209,7 @@ See the companion [Agent Failure Taxonomy Matrix and Reference Patterns](TAXONOM
 - [Generative Agents: Interactive Simulacra of Human Behavior (Park et al., 2023)](https://arxiv.org/abs/2304.03442) - Pioneers recency-importance-relevance memory retrieval scoring and periodic reflection trees. (research)
 - [CORE-MAS: Counterfactual, Task-Aware Recoverable Memory for Collaborative LLM Agents (Xu and Liu, 2026)](https://arxiv.org/abs/2612.07503) - Distributed LLM agents must retain enough evidence to complete future tasks when part of their collective memory becomes unavailable, which requires. (research)
 - [Measuring Contextual Privacy in Post-Trained LLM Agents: From Probabilistic Decisions to Tool Actions (Liu et al., 2026)](https://arxiv.org/abs/2612.19624) - As large language model (LLM) agents increasingly access and transmit information through external tools, ensuring that their actions comply. (research)
+- [DuoGate: Action and Context Control for Reliable Language Agents (Guo et al., 2026)](https://arxiv.org/abs/2612.29806) - LLM agents can report success without executing the actions a task requires. (research)
 
 ### Prompt Injection, Security, and Alignment
 
@@ -238,6 +239,8 @@ See the companion [Agent Failure Taxonomy Matrix and Reference Patterns](TAXONOM
 - [Communication-Aware Hybrid Quantum--Classical Multi-Agent RL for Self-Adaptive Multi-Source Tracking (Do and Nguyen, 2026)](https://arxiv.org/abs/2612.19648) - Self-adaptive sensor networks must autonomously coordinate sensing and communication under partial observability, finite energy, unreliable links. (research)
 - [Learning Coordination from Drift in LLM-Based Multi-Agent Systems (Park et al., 2026)](https://arxiv.org/abs/2612.20517) - Large language model (LLM)-based multi-agent systems have shown strong collaborative capabilities through communication, planning, and role. (research)
 - [GHOST: Botnets as a Swarm Execution Platform for an Adversarial Multi-Agent Orchestrator (Simpson et al., 2026)](https://arxiv.org/abs/2612.20060) - Motivated by a lack of empirical telemetry on agentic orchestration of distributed attacks, we introduce the Generative Hierarchical Orchestration. (research)
+- [Fast, Cheap, and Faithful: A Regional Sandbox for Autonomous RecSys Research (Wu et al., 2026)](https://arxiv.org/abs/2612.30146) - LLM agents can now implement new modeling ideas in hours, shifting the bottleneck in large-scale recommender systems from ideation to evaluation. (research)
+- [HierarchicalRCA: A Multi-Agent Framework for Joint Root-Cause Diagnosis and Fault Propagation Reconstruction (Ye et al., 2026)](https://arxiv.org/abs/2612.30905) - A fault in one microservice can delay requests and disrupt jobs across several other services. (research)
 
 ### Maintainer Preprints
 
