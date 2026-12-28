@@ -200,6 +200,8 @@ See the companion [Agent Failure Taxonomy Matrix and Reference Patterns](TAXONOM
 - [From Denial to Detour: How Recovery Hints Enable Authorization Bypass in LLM Agents (Lian et al., 2026)](https://arxiv.org/abs/2611.37500) - To make LLM agents more reliable, tool developers often tell the agent what to do next in their error messages, for example by suggesting another. (research)
 - [AI Agent Governance with Formal Verification (Shao et al., 2026)](https://arxiv.org/abs/2612.19882) - Institutions deploying AI agents built on large language models (LLMs) need assurance that their rules are followed. (research)
 - [Decision Models as Safety Judges for LLM Agents: An Empirical Study (Chen et al., 2026)](https://arxiv.org/abs/2612.19660) - Securing LLM agents requires accurate, low-latency safety judgments across user requests, external content, tool calls, multi-step actions, and final. (research)
+- [ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback (Wang et al., 2026)](https://arxiv.org/abs/2612.31059) - Multimodal LLM agents offer a promising paradigm for building simulation-ready worlds from embodied manipulation videos via code synthesis. (research)
+- [iMS Priority: A Resilient Scheduler for Chains of Intelligent Microservices (Hamada et al., 2026)](https://arxiv.org/abs/2612.29803) - An LLM agent turns one user request into a chain of dependent model calls: a ReAct loop, a tree search, a multi-turn conversation. (research)
 
 ### Memory and Long-Context Stability
 
