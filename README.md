@@ -212,6 +212,7 @@ See the companion [Agent Failure Taxonomy Matrix and Reference Patterns](TAXONOM
 - [CORE-MAS: Counterfactual, Task-Aware Recoverable Memory for Collaborative LLM Agents (Xu and Liu, 2026)](https://arxiv.org/abs/2612.07503) - Distributed LLM agents must retain enough evidence to complete future tasks when part of their collective memory becomes unavailable, which requires. (research)
 - [Measuring Contextual Privacy in Post-Trained LLM Agents: From Probabilistic Decisions to Tool Actions (Liu et al., 2026)](https://arxiv.org/abs/2612.19624) - As large language model (LLM) agents increasingly access and transmit information through external tools, ensuring that their actions comply. (research)
 - [DuoGate: Action and Context Control for Reliable Language Agents (Guo et al., 2026)](https://arxiv.org/abs/2612.29806) - LLM agents can report success without executing the actions a task requires. (research)
+- [Auth2State: Benchmarking Personalized Privacy in LLM Agent Memory (Chen, 2026)](https://arxiv.org/abs/2612.40465) - Memory benchmarks for LLM agents test whether an assistant can remember what a user said, but rarely whether it may, and for how long. (research)
 
 ### Prompt Injection, Security, and Alignment
 
@@ -225,6 +226,7 @@ See the companion [Agent Failure Taxonomy Matrix and Reference Patterns](TAXONOM
 - [ChipArc: Auditable Multi-Agent RTL Generation, Repair and Optimization with Verifier-Gated Memory (Wang et al., 2026)](https://arxiv.org/abs/2611.37679) - Register-transfer level (RTL) code must be both functionally correct and physically efficient in timing, area, and energy, yet LLM-based RTL agents. (research)
 - [DefenseComposer: Knowledge-Guided Defense Stacking Against Indirect Prompt Injection (Chen et al., 2026)](https://arxiv.org/abs/2611.37071) - Production large language model (LLM) agent systems increasingly combine multiple defenses to mitigate indirect prompt injection (IPI). (research)
 - [SoK: Security Benchmarking for Autonomous AI Agents (Samuel et al., 2026)](https://arxiv.org/abs/2612.06948) - Large Language Model (LLM)-based agents are rapidly evolving from stateless text generators into tool-integrated, stateful, and multi-agent systems. (research)
+- [Compare the Effects, Not the Run: Typed-Effect Metamorphic Testing for LLM-Agent Prompt Injection (Ma, 2026)](https://arxiv.org/abs/2612.40396) - LLM agents act through tools, making them targets for indirect prompt injection: an attacker hides an instruction in content the agent reads. (research)
 
 ### Multi-Agent Debate and Evaluation Papers
 
@@ -243,6 +245,7 @@ See the companion [Agent Failure Taxonomy Matrix and Reference Patterns](TAXONOM
 - [GHOST: Botnets as a Swarm Execution Platform for an Adversarial Multi-Agent Orchestrator (Simpson et al., 2026)](https://arxiv.org/abs/2612.20060) - Motivated by a lack of empirical telemetry on agentic orchestration of distributed attacks, we introduce the Generative Hierarchical Orchestration. (research)
 - [Fast, Cheap, and Faithful: A Regional Sandbox for Autonomous RecSys Research (Wu et al., 2026)](https://arxiv.org/abs/2612.30146) - LLM agents can now implement new modeling ideas in hours, shifting the bottleneck in large-scale recommender systems from ideation to evaluation. (research)
 - [HierarchicalRCA: A Multi-Agent Framework for Joint Root-Cause Diagnosis and Fault Propagation Reconstruction (Ye et al., 2026)](https://arxiv.org/abs/2612.30905) - A fault in one microservice can delay requests and disrupt jobs across several other services. (research)
+- [Scout: Knowledge-Grounded, Telemetry-Gated Multi-Agent Bug Finding for a Production DBMS (Leeka, 2026)](https://arxiv.org/abs/2612.40654) - Large database management systems accumulate faults across query optimization, execution, storage, recovery, and cloud-service boundaries. (research)
 
 ### Maintainer Preprints
 
