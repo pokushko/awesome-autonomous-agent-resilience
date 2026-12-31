@@ -202,6 +202,7 @@ See the companion [Agent Failure Taxonomy Matrix and Reference Patterns](TAXONOM
 - [Decision Models as Safety Judges for LLM Agents: An Empirical Study (Chen et al., 2026)](https://arxiv.org/abs/2612.19660) - Securing LLM agents requires accurate, low-latency safety judgments across user requests, external content, tool calls, multi-step actions, and final. (research)
 - [ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback (Wang et al., 2026)](https://arxiv.org/abs/2612.31059) - Multimodal LLM agents offer a promising paradigm for building simulation-ready worlds from embodied manipulation videos via code synthesis. (research)
 - [iMS Priority: A Resilient Scheduler for Chains of Intelligent Microservices (Hamada et al., 2026)](https://arxiv.org/abs/2612.29803) - An LLM agent turns one user request into a chain of dependent model calls: a ReAct loop, a tree search, a multi-turn conversation. (research)
+- [Fail or Foul: Evaluating Unsafe Goal-Seeking in LLM Agents When Legitimate Reward Acquisition Is Blocked (Wang et al., 2026)](https://arxiv.org/abs/2612.40708) - Reward hacking poses a growing safety concern for LLM agents. (research)
 
 ### Memory and Long-Context Stability
 
@@ -213,6 +214,7 @@ See the companion [Agent Failure Taxonomy Matrix and Reference Patterns](TAXONOM
 - [Measuring Contextual Privacy in Post-Trained LLM Agents: From Probabilistic Decisions to Tool Actions (Liu et al., 2026)](https://arxiv.org/abs/2612.19624) - As large language model (LLM) agents increasingly access and transmit information through external tools, ensuring that their actions comply. (research)
 - [DuoGate: Action and Context Control for Reliable Language Agents (Guo et al., 2026)](https://arxiv.org/abs/2612.29806) - LLM agents can report success without executing the actions a task requires. (research)
 - [Auth2State: Benchmarking Personalized Privacy in LLM Agent Memory (Chen, 2026)](https://arxiv.org/abs/2612.40465) - Memory benchmarks for LLM agents test whether an assistant can remember what a user said, but rarely whether it may, and for how long. (research)
+- [Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory (Liu et al., 2026)](https://arxiv.org/abs/2612.40629) - Long-term memory enables large language model (LLM) agents to reuse information across sessions, but also lets poisoned, tampered, or stale memories. (research)
 
 ### Prompt Injection, Security, and Alignment
 
